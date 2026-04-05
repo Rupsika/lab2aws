@@ -1,0 +1,23 @@
+AIM:
+To create an Ubuntu Virtual Machine on Amazon AWS.
+
+REQUIREMENTS:
+AWS Account
+
+PROCEDURE:
+
+1. Login to AWS Console
+2. Open EC2 Dashboard
+3. Launch Instance
+4. Choose Ubuntu 22.04 LTS
+5. Select t2.micro
+6. Create key pair
+7. Allow SSH
+8. Launch instance
+9. Connect using EC2 Instance Connect
+10. Run:
+   sudo apt update
+   sudo apt upgrade -y
+
+RESULT:
+Successfully created Ubuntu VM on AWS EC2.
